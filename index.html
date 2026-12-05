@@ -1,0 +1,25 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@500;700&family=Mukta+Vaani:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><title>লগইন | শিকল</title></head><body>
+<div class="login">
+<section class="hero"><div class="brand">শিকল</div>
+<h1>ঠিক মাল, ঠিক দোকানে, মেয়াদের আগে</h1>
+<p>কোন দোকানে কত মাল আর কোন ব্যাচ পাঠাবেন, তা আগেই জানুন। বিক্রি না হওয়া মাল আগেই ধরা পড়ে।</p>
+<div class="preview" aria-hidden="true">
+<div class="list-row"><span>রহিম স্টোর<br><span class="muted small">প্রাণ জুস, ১২টি</span></span><span class="pill hi num">উচ্চ, ৯৭%</span></div>
+<div class="list-row"><span>করিম মুদি<br><span class="muted small">বিস্কুট, ২০টি</span></span><span class="pill mid num">মাঝারি, ৬২%</span></div>
+<div class="list-row"><span>স্কুল গেটের দোকান<br><span class="muted small">জুস, ২৪টি</span></span><span class="pill lo num">কম, ১৪%</span></div>
+<p class="cap">নমুনা তথ্য</p></div>
+<p class="demo">ডেমো সংস্করণ, সব তথ্য বানানো।</p></section>
+
+<section class="pane"><form class="form" id="login" novalidate>
+<h2>লগইন করুন</h2><p class="sub">মোবাইল নম্বর আর পাসওয়ার্ড দিন।</p>
+<fieldset class="field seg" style="border:0"><legend style="position:absolute;left:-9999px">আপনি কে?</legend>
+<label><input type="radio" name="role" value="distributor.html#/overview" checked><span>ডিস্ট্রিবিউটর</span></label>
+<label><input type="radio" name="role" value="retailer.html#/home"><span>দোকানদার</span></label></fieldset>
+<div class="field" id="f-phone"><label for="phone">মোবাইল নম্বর</label>
+<input id="phone" type="text" inputmode="numeric" autocomplete="tel" placeholder="01XXXXXXXXX" aria-describedby="e-phone"><p class="err" id="e-phone" role="alert"></p></div>
+<div class="field" id="f-pass"><label for="pass">পাসওয়ার্ড</label>
+<div class="pw"><input id="pass" type="password" autocomplete="current-password" aria-describedby="e-pass"><button type="button" id="toggle" aria-label="পাসওয়ার্ড দেখান">দেখান</button></div><p class="err" id="e-pass" role="alert"></p></div>
+<button class="btn" type="submit" id="go">লগইন</button>
+<p class="note">ডেমো: যেকোনো ০১ দিয়ে শুরু ১১ সংখ্যার নম্বর আর ৪ অক্ষরের পাসওয়ার্ড দিলেই ঢোকা যাবে। কোনো তথ্য সংরক্ষণ হয় না।</p>
+</form></section></div>
+<script src="js/login.js"></script></body></html>

@@ -1,0 +1,41 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@500;700&family=Mukta+Vaani:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><title>দোকানদার | শিকল</title></head><body>
+<div class="app">
+<header class="appbar"><h1>রহিম স্টোর</h1><p>ডেমো, দোকান ও পণ্যের নাম উদাহরণ</p></header>
+<main class="screen">
+
+<section id="home" class="view">
+<div class="two-stat"><div class="panel"><span class="muted small">আজকের বিক্রি</span><div class="sales-big num">৳১৮,৪৫০</div></div>
+<div class="panel"><span class="muted small">মোট পণ্য</span><div class="sales-big num">৪২</div></div></div>
+<div class="warn-panel"><h3>আগে বিক্রি করুন</h3><p>প্রাণ জুস, মেয়াদ বাকি ২০ দিন। এই ৬টা জুসে ৳৩ ছাড় দিন, নইলে মেয়াদ পার হবে।</p>
+<div class="actions" data-confirm><button class="btn" data-answer="yes">মানলাম</button><button class="btn ghost" data-answer="no">মানলাম না</button><span class="status"></span></div></div>
+<div class="panel"><h3>অর্ডারের পরামর্শ</h3><p class="small">ডিম ৩ ডজন অর্ডার করুন। এই হারে ২ দিনে শেষ হবে।</p>
+<div class="actions" data-confirm><button class="btn ghost" data-answer="yes">অর্ডার তালিকায় রাখুন</button><span class="status"></span></div></div>
+<div class="panel"><h3>বাংলায় জিজ্ঞেস করুন</h3><p class="small muted">নমুনা: “এই সপ্তাহে কোন পণ্য সবচেয়ে বেশি বিক্রি হয়েছে?”</p>
+<div class="actions"><button class="btn ghost" disabled><i data-i="mic"></i>বলুন (মকআপে চালু নয়)</button></div></div>
+</section>
+
+<section id="stock" class="view">
+<div class="panel"><input id="stock-search" type="search" placeholder="পণ্য খুঁজুন" aria-label="পণ্য খুঁজুন"></div>
+<div class="panel" id="stock-list">
+<div class="list-row"><span><b>প্রাণ জুস</b><br><span class="muted small">মেয়াদ ২০ দিন</span></span><span class="num">১২টি</span></div>
+<div class="list-row"><span><b>ডিম</b><br><span class="muted small">মেয়াদ ৭ দিন</span></span><span><span class="pill hi">স্টক কম</span> <b class="num">২ ডজন</b></span></div>
+<div class="list-row"><span><b>সয়াবিন তেল ১ লিটার</b><br><span class="muted small">মেয়াদ ৯০ দিন</span></span><span><span class="pill mid">স্টক কম</span> <b class="num">৩টি</b></span></div>
+<div class="list-row"><span><b>গুঁড়া দুধ</b><br><span class="muted small">মেয়াদ ৪০ দিন</span></span><span class="num">৮টি</span></div>
+<p class="empty" id="stock-empty" style="display:none">এই নামে কোনো পণ্য নেই। বানান বদলে আবার খুঁজুন।</p></div>
+<button class="btn" disabled><i data-i="scan"></i>বারকোড স্ক্যান (মকআপে চালু নয়)</button>
+</section>
+
+<section id="expiry" class="view"><div class="panel"><h3>মেয়াদের সতর্কতা</h3>
+<div class="list-row"><span><b>প্রাণ জুস, ৬টি</b><br><span class="muted small">মেয়াদ বাকি ২০ দিন</span></span><span class="pill hi">ঝুঁকি বেশি</span></div>
+<div class="list-row"><span><b>ডিম, ২ ডজন</b><br><span class="muted small">মেয়াদ বাকি ৭ দিন</span></span><span class="pill mid">দ্রুত বিক্রি করুন</span></div></div>
+<div class="warn-panel"><h3>ছাড়ের পরামর্শ</h3><p>এই ৬টা জুসে ৳৩ ছাড় দিন, নইলে মেয়াদ পার হবে।</p>
+<div class="actions" data-confirm><button class="btn" data-answer="yes">মানলাম</button><button class="btn ghost" data-answer="no">মানলাম না</button><span class="status"></span></div></div></section>
+
+<section id="books" class="view"><div class="panel"><span class="muted small">আজকের বিক্রি</span><div class="sales-big num">৳১৮,৪৫০</div></div>
+<div class="panel"><div class="list-row"><span>আনুমানিক লাভ</span><b class="num">৳২,৩১০</b></div>
+<div class="list-row"><span>মেয়াদ বা নষ্টে ক্ষতি (এ মাসে)</span><b class="num">৳৪২০</b></div></div></section>
+</main>
+<nav class="tabs" data-nav aria-label="প্রধান মেনু">
+<a href="#/home"><i data-i="home"></i>হোম</a><a href="#/stock"><i data-i="box"></i>স্টক</a>
+<a href="#/expiry"><i data-i="alert"></i>মেয়াদ</a><a href="#/books"><i data-i="chart"></i>হিসাব</a></nav>
+</div><script src="js/app.js"></script></body></html>
